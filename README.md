@@ -23,22 +23,6 @@ Aprendendo, praticando e construindo projetos.
 
 <br>
 
-<h2 align="center">📊 GitHub Statistics</h2>
-
-<div align="center">
-
-<a href="https://github.com/samukasz7">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=samukasz7&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-</a>
-
-<a href="https://github.com/samukasz7">
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samukasz7&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
-</a>
-
-</div>
-
-<br>
-
 <h2 align="center">⚡ Technologies & Tools</h2>
 
 <div align="center">
@@ -54,30 +38,6 @@ Aprendendo, praticando e construindo projetos.
 <div align="center">
 
 <img src="https://streak-stats.demolab.com?user=samukasz7&theme=tokyonight&hide_border=true&background=0D1117"/>
-
-</div>
-
-<br>
-
-<h2 align="center">🚀 Featured Projects</h2>
-
-<div align="center">
-
-<a href="https://github.com/samukasz7/Python-POO">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=samukasz7&repo=Python-POO&theme=tokyonight&hide_border=true"/>
-</a>
-
-<a href="https://github.com/samukasz7/ExerciciosJavaScript">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=samukasz7&repo=ExerciciosJavaScript&theme=tokyonight&hide_border=true"/>
-</a>
-
-<a href="https://github.com/samukasz7/VueJs-e-API">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=samukasz7&repo=VueJs-e-API&theme=tokyonight&hide_border=true"/>
-</a>
-
-<a href="https://github.com/samukasz7/Python">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=samukasz7&repo=Python&theme=tokyonight&hide_border=true"/>
-</a>
 
 </div>
 
